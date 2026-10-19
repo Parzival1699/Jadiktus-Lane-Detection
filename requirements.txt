@@ -1,0 +1,10 @@
+# Demo (runs on CPU)
+ultralytics>=8.4.0
+opencv-python
+numpy
+
+# Only needed to re-run the Colab notebook locally
+kagglehub
+
+# Versions used for training (Google Colab): Python 3.13.15, ultralytics 8.4.182, torch 2.11.0+cu130
+# Record your demo PC's versions with:  pip freeze | findstr /i "ultralytics opencv numpy torch"
