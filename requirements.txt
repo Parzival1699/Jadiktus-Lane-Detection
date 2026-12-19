@@ -1,0 +1,6 @@
+ultralytics>=8.3
+opencv-python
+numpy
+pillow
+# optional, for the fast CPU model:
+openvino

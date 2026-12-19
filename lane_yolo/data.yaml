@@ -1,0 +1,12 @@
+path: lane_yolo
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: divider-line
+  1: dotted-line
+  2: double-line
+  3: road-sign-line
+  4: solid-line
+  5: lane
+  6: line
