@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/
+results/screens/
+# Large videos go in external storage (Drive/YouTube) and are linked from demonstration/README.md
+*.mp4
+*.mov
+*.avi
+# NOTE: models/best.pt (7 MB) is intentionally tracked
